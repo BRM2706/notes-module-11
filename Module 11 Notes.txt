@@ -1,0 +1,65 @@
+Brian Melgar 
+
+November 23 2025 
+
+CSC 211 
+
+ 
+
+Functional Programming- 
+
+A programming style centered around: 
+
+Pure functions 
+
+Immutability 
+
+Avoiding side effects 
+
+Passing functions as data 
+
+Complements object-oriented programming in Java. 
+
+Makes code cleaner, easier to test, and more concise. 
+
+Lambdas -  
+
+An interface with exactly one abstract method. 
+
+Lambdas can be used wherever a functional interface is expected. 
+
+Lambdas provide a shorter way to write methods. 
+
+(parameters) -> expression 
+
+(parameters) -> { statements } 
+
+Useful for callbacks, sorting, iteration, event handling, filtering, etc. 
+
+Streams -  
+
+A stream is a sequence of data that supports functional-style operations. 
+
+Streams do not store data; they process it. 
+
+Allows building pipelines of operations such as: 
+
+filtering 
+
+mapping 
+
+reducing 
+
+filter() 
+
+map() 
+
+sorted() 
+
+forEach() 
+
+collect() 
+
+reduce() 
+
+(Useful for working with complex data or nested structures.) 
